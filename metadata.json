@@ -1,0 +1,5 @@
+{
+  "name": "AusMortgage CDR Broker",
+  "description": "A professional Australian mortgage broker tool leveraging Gemini to simulate CDR data retrieval for comprehensive loan comparison, LMI calculation, and amortization analysis.",
+  "requestFramePermissions": []
+}
